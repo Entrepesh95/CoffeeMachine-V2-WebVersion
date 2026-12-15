@@ -6,8 +6,10 @@ front-end styled to look like a real coffee machine — the black screen on the
 machine photo becomes a working touch menu where you pick a drink, insert coins,
 and brew.
 
-<!-- Add a GIF of a brew here — it makes this project -->
-<!-- ![Demo](demo.gif) -->
+## main page
+![front page](https://github.com/Entrepesh95/CoffeeMachine-V2-WebVersion/blob/main/coffe%20machine%20front.png))
+
+## menu page
 
 ## What it does
 - Shows the drinks menu on the machine's screen
