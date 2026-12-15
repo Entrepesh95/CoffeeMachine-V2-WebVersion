@@ -7,9 +7,10 @@ machine photo becomes a working touch menu where you pick a drink, insert coins,
 and brew.
 
 ## main page
-![front page](https://github.com/Entrepesh95/CoffeeMachine-V2-WebVersion/blob/main/coffe%20machine%20front.png))
+![front page](https://github.com/Entrepesh95/CoffeeMachine-V2-WebVersion/blob/main/coffe%20machine%20front.png)
 
-## menu page
+## Options page
+![coffee options](https://github.com/Entrepesh95/CoffeeMachine-V2-WebVersion/blob/main/cofee-making.png)
 
 ## What it does
 - Shows the drinks menu on the machine's screen
