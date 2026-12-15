@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Machine</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="stage">
+        
+        <div class="machine">
+            <img class="machine-photo"
+                 src="{{ url_for('static', filename='machine.png') }}"
+                 alt="Coffee machine">
+
+            <!-- The screen positioned over the black panel -->
+            <div class="screen" id="screen">
+                <div class="screen-head">Super Coffee Machine</div>
+
+                <!-- the drink grid -->
+                <div class="view" id="view-menu">
+                    <div class="grid" id="drink-grid"><!-- filled by JS --></div>
+                </div>
+
+                <!--pay then brew -->
+                <div class="view hidden" id="view-pay">
+                    <div class="pay-drink" id="pay-drink">Latte</div>
+                    <div class="pay-cost" id="pay-cost">$2.50</div>
+                    <div class="pay-inserted">Inserted: <span id="inserted">$0.00</span></div>
+                    <div class="coins" id="coins"><!-- filled by JS --></div>
+                    <div class="pay-actions">
+                        <button class="btn ghost" id="btn-cancel">Cancel</button>
+                        <button class="btn" id="btn-brew">Brew</button>
+                    </div>
+                </div>
+
+                <!--result / brewing -->
+                <div class="view hidden" id="view-result">
+                    <div class="result-msg" id="result-msg"></div>
+                </div>
+
+                
+                <div class="status" id="status">💧-- &nbsp; 🥛-- &nbsp; ☕--</div>
+            </div>
+        </div>
+
+        <p class="hint">Pick a drink, drop in coins, hit Brew and enjoy it!</p>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
